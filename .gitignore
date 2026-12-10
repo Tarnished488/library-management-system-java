@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.idea/
+.vscode/
+.claude/
+.DS_Store
+.directory
+*.class
+bin/
+build/
+.classpath
+.project
+.settings/
